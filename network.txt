@@ -1,0 +1,5 @@
+Campus Park Green 6
+Campus Park Red 4
+Park Center Green 3
+Center Museum Blue 5
+Port Bay Ferry 8
