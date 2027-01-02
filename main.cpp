@@ -1,3 +1,4 @@
+#include "diagram.h"
 #include <algorithm>
 #include <iostream>
 #include <map>
@@ -12,8 +13,9 @@ using State = pair<string,string>; // station and arriving line
 struct Edge { State next; int minutes; };
 
 int main(int argc, char** argv) {
-    if (argc != 4) {
-        cerr << "Usage: route SOURCE TARGET TRANSFER_MINUTES < network.txt\n";
+    bool svg = argc == 5 && string(argv[4]) == "--svg";
+    if (argc != 4 && !svg) {
+        cerr << "Usage: route SOURCE TARGET TRANSFER_MINUTES [--svg] < network.txt\n";
         return 2;
     }
     int penalty;
@@ -50,6 +52,7 @@ int main(int argc, char** argv) {
             vector<State> path;
             for (State s=u; s!=start; s=parent.at(s)) path.push_back(s);
             reverse(path.begin(),path.end());
+            if (svg) { diagram(start.first, path, cost, penalty); return 0; }
             cout << cost << " min | " << start.first;
             for (auto [station,service]: path) cout << " -" << service << "-> " << station;
             cout << '\n';

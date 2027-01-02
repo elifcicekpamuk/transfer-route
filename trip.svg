@@ -1,0 +1,19 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 580 450' font-family='sans-serif' fill='#153042'>
+<rect width='100%' height='100%' rx='20' fill='#f1f6f6'/>
+<text x='28' y='40' font-size='22' font-weight='bold'>Trip · 18 min</text>
+<path d='M44 92v100' stroke='#007962' stroke-width='8'/>
+<text x='70' y='147' fill='#007962'>Green</text>
+<circle cx='44' cy='92' r='12' fill='white' stroke='#153042' stroke-width='4'/>
+<text x='70' y='98' font-size='19' font-weight='bold'>Campus</text>
+<path d='M44 192v100' stroke='#007962' stroke-width='8'/>
+<text x='70' y='247' fill='#007962'>Green</text>
+<circle cx='44' cy='192' r='12' fill='white' stroke='#153042' stroke-width='4'/>
+<text x='70' y='198' font-size='19' font-weight='bold'>Park</text>
+<path d='M44 292v100' stroke='#265ac2' stroke-width='8'/>
+<text x='70' y='347' fill='#265ac2'>Blue</text>
+<circle cx='44' cy='292' r='12' fill='white' stroke='#153042' stroke-width='4'/>
+<text x='70' y='298' font-size='19' font-weight='bold'>Center</text>
+<text x='335' y='297' fill='#984329'>Transfer +4 min</text>
+<circle cx='44' cy='392' r='12' fill='white' stroke='#153042' stroke-width='4'/>
+<text x='70' y='398' font-size='19' font-weight='bold'>Museum</text>
+</svg>

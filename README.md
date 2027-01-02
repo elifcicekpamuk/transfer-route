@@ -1,6 +1,10 @@
 # Transfer Route
 
 Which train should you take when a faster first leg means changing lines?
+![Campus to Museum via Park and Center](trip.svg)
+
+Add `--svg` to draw any computed itinerary with service names, transfer penalties and total time. The schematic uses equal stop spacing and is intended for short station names.
+
 
 ```sh
 g++ -std=c++17 -O2 main.cpp -o route
@@ -8,6 +12,7 @@ g++ -std=c++17 -O2 main.cpp -o route
 # 9 min | Campus -Green-> Park -Green-> Center
 ./route Campus Center 0 < network.txt
 # 7 min | Campus -Red-> Park -Green-> Center
+./route Campus Museum 4 --svg < network.txt > trip.svg
 sh test.sh
 ```
 

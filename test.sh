@@ -14,3 +14,6 @@ check '0 min | Port' Port Port 2
 ./route Park Unknown 1 < network.txt && exit 1 || test $? = 2
 ./route Park Center -2 < network.txt && exit 1 || test $? = 2
 echo 'A B Green -1' | ./route A B 1 && exit 1 || test $? = 2
+./route Campus Museum 4 --svg < network.txt | grep -q 'Transfer +4 min'
+echo 'A&B C Green 5' | ./route 'A&B' C 1 --svg | grep -q 'A&amp;B'
+./route Park Park 2 --svg < network.txt | grep -q 'Trip · 0 min'
